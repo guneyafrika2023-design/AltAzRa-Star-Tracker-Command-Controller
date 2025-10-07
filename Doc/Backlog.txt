@@ -1,0 +1,29 @@
+STAR TRACKER
+    New Version
+        MDF with wider dimensions
+
+ALT-AZ-RA CONTROLLER
+
+    [DONE]>platesolve automatically captures and solves image
+    Panorama (multiple tile) mode
+    WiFi support for Alt-Az controller
+    Support for other lenses and focal lengths
+    [DONE]Shoot photos and control camera from inside Alt-Az-Ra Controller
+        Raspberry Pi as intermediary to PC
+            gphoto2 tool
+    Develop INDI Driver
+    Alt-Az Controller Harness
+    Automated test pack
+    GUI
+
+ALT-AZ CONTROLLER
+    WiFi support
+    Start/Stop/Rewind tracking from ALT-AZ Controller
+    [DONE]Monitor tracking status
+    Remove Jog capability
+    Physical limit switches
+    Stable camera shoe
+
+RA CONTROLLER
+    Start/Stop/Rewind tracking from ALT-AZ Controller
+    Assemble original BluePill to support 1-hour exposure

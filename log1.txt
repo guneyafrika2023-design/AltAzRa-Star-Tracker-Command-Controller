@@ -1,0 +1,138 @@
+star-tracker> centerpolaris
+/home/astroberry
+
+Model                          Port
+----------------------------------------------------------
+Canon EOS 6D                   usb:001,003
+
+C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_22-57-57.cr2 C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_22-57-57.jpg
+star-tracker>
+star-tracker> connect
+Waiting for info from telescope controller...
+b'READY\n'
+Connected to COM3
+
+star-tracker> confirm_alignment
+Alignment confirmed. Assuming telescope points to North Pole
+Alt, Az: 41.0301, 0.0068
+
+star-tracker> goto -s deneb
+Goto command: <:+033864;-023622#>
+GOTO_READY
+
+SLEWING
+
+..
+READY
+
+star-tracker> tracking --start
+star-tracker> status
+Observation Location: Istanbul: (lat_deg=41.033055, lon_deg=29.0, elev_m=0.0)
+UTC Now: 2022-09-25 19:59:38.110391
+Connected to telescope
+Polar alignment status: Aligned
+
+Tracking is ON
+Tracking since 0.07 minutes
+Telescope points to (Ra-Dec): 310.6868, 45.3646
+Telescope points to (Alt-Az): 72.9879, 292.6143
+
+star-tracker> centerpolaris
+/home/astroberry
+
+Model                          Port
+----------------------------------------------------------
+Canon EOS 6D                   usb:001,003
+
+C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-00-12.cr2 C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-00-12.jpg
+star-tracker> platesolve
+/home/astroberry
+
+Model                          Port
+----------------------------------------------------------
+Canon EOS 6D                   usb:001,003
+
+C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-05-10.cr2 C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-05-10.jpg
+Image date: 2022-09-25 20:05:05.118001 UTC
+Solving...
+
+Plate solved (Ra, Dec): 311.81, 46.52
+The telescope thinks that it is looking at (Ra, Dec): 312.21, 45.36
+
+Separation: 1.1909345350641811 degrees
+Syncing telescope to plate solution
+
+star-tracker> goto -s deneb
+Telescope tracking needs to be rewound before further operation!
+
+star-tracker> tracking --stop
+star-tracker> platesolve
+/home/astroberry
+
+Model                          Port
+----------------------------------------------------------
+Canon EOS 6D                   usb:001,003
+
+C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-07-28.cr2 C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-07-28.jpg
+Image date: 2022-09-25 20:07:22.765956 UTC
+Solving...
+
+Plate solved (Ra, Dec): 313.82, 46.54
+The telescope thinks that it is looking at (Ra, Dec): 312.69, 46.61
+
+Separation: 0.7756581465518871 degrees
+Syncing telescope to plate solution
+
+star-tracker> goto -s deneb
+Goto command: <:+000135;-005689#>
+GOTO_READY
+
+SLEWING
+
+
+READY
+
+star-tracker> centerpolaris
+/home/astroberry
+
+Model                          Port
+----------------------------------------------------------
+Canon EOS 6D                   usb:001,003
+
+C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-08-30.cr2 C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-08-30.jpg
+star-tracker> platesolve
+/home/astroberry
+
+Model                          Port
+----------------------------------------------------------
+Canon EOS 6D                   usb:001,003
+
+C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-08-55.cr2 C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-08-55.jpg
+Image date: 2022-09-25 20:08:50.262891 UTC
+Solving...
+
+Plate solved (Ra, Dec): 310.61, 45.36
+The telescope thinks that it is looking at (Ra, Dec): 310.84, 45.36
+
+Separation: 0.15926991219281122 degrees
+Syncing telescope to plate solution
+
+star-tracker> goto -s deneb
+Goto command: <:-000040;-000561#>
+GOTO_READY
+
+SLEWING
+
+
+READY
+
+star-tracker> centerpolaris
+/home/astroberry
+
+Model                          Port
+----------------------------------------------------------
+Canon EOS 6D                   usb:001,003
+
+C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-09-37.cr2 C:\Users\murat\AstroPictures\2022-09-25\2022-09-25_23-09-37.jpg
+star-tracker> tracking --start
+star-tracker>

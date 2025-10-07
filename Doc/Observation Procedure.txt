@@ -1,0 +1,123 @@
+LOGISTICS:
+    Long power cable
+    5-way extension cable
+    Ground platform
+    Bricks and tiles to aid leveling
+    Additional weights to stabilize the platform
+    GoTo circuit
+        12V supply
+        CP2102 USB serial adapter with jumper cables
+    Tracking circuit
+        12V supply
+        5V USB supply with micro USB jack
+    Bakhtinov filter
+    Red flashlight
+    Portable table
+    Portable chair
+    Mosquito spray
+
+Make sure the rifle scope is aligned to the Star Tracker axis.
+
+Level the ground platform. Check with a bubble level tool.
+    Orient towards the north
+    Leave screw adjustment margin for further fine tuning with telescope
+Place the workbench.
+    Orient towards the north as precisely as possible
+Place the Star Tracker
+    Put the steel shelf part under Star Tracker to prevent it from rocking, because of its uneven bottom surface.
+
+Incline the workbench, together with Star Tracker to point to roughly 35 degrees vertically
+
+Connect DSLR
+    Connect DSLR to power
+    USB cable between DSLR and PC
+
+Connect GoTo Controller
+    CP2102 jumpers to Goto controller, and USB side to PC
+    Alt/Az motor connections
+    12V supply
+
+Connect tracking controller
+    12V supply
+    5V USB on Bluepill
+    Limit switch
+    Tracking motor connection
+
+Focus the DSLR
+    Put on the Bakhtinov filter
+    Capture an image with the APT utility
+    Move the focus ring of the lens
+
+Confirm DSLR configuration
+    Memory card inserted
+    Sigma lens in manual mode
+    Sigma lens stabilization disabled
+    Camera in M mode
+    Camera capture mode is RAW+JPG in highest resolution
+    Camera WiFi is off
+    Mirror lockup delay is 2 seconds
+    ISO setting as needed
+
+Orient the rifle scope to Polaris
+    Use the 3D-printed phone housing to use the rifle scope in combination with smart phone
+    First roughly align any big difference by turning the whole workbench assembly
+    To fine tune, use the Alt, Az screws
+    Use the camera app on smartphone. Select the portrait mode to lock the phone to the appropriate zoom camera.
+
+Check parameters in Alt-Az-Ra controller
+    Set Location to where you are
+    Check time and date on PC
+    Confirm the <camera_folder> parameter in the Alt-Az-Ra Controller is correct
+
+Take a picture with the DSLR and use the visual utility to orient the camera to Polaris
+    > centerpolaris
+
+Make sure the rifle scope is still pointing to Polaris
+
+Orient the Star Tracker axis to Celestial North
+    > northalignment
+    Turn the Alt/Az adjustment screws as advised by the utility
+
+Confirm North alignment
+    > confirm_alignment
+
+Perform a goto
+    > goto -s starname
+    > goto -m messiername
+    > goto -z altaz
+    > goto -r radec
+
+Take a picture with the DSLR and solve it
+    Use the APT utility to capture image
+    > platesolve
+    Check with planetarium where the camera is looking
+    Platesolve automatically updates the telescope position information (i.e. syncs the telescope to solved coordinates)
+
+Issue subsequent gotos if needed (just repeat the same goto command after a platesolve)
+
+Start tracking
+    > tracking --start
+
+Capture payload images while tracking
+    > capture_series --nframes 30 --alias "M31" --seconds 30 --iso 3200 --aperture 2.8
+
+Stop tracking and rewind
+    > tracking --stop
+
+If additional exposure is needed, issue another goto to the same target
+and repeat the steps as many times as needed
+
+
+OBSERVATION NOTES:
+Centerpolaris mouseclick auto-jog: movement is 5-6 times shorter than desired position. Direction looks like correct.
+Centerpolaris should automatically take the next picture and cycle
+
+> Northalignament:
+    When originally captured image is manually turned and aligned:
+    Alpha0_adjusted = -7.27
+    When code is modified to have an automatically aligned picture at once (empirical value):
+    Alpha0_adjustment=-13.6
+    Note that this value is twice the first value!
+    Also, on the screen the message "Alpha0_adjustment: -7.27" is displayed.
+
+    Did not test if advised screw turns were correct.
